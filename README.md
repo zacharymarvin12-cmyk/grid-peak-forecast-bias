@@ -2,7 +2,7 @@
 
 Research note, 19 November 2026 (America/New_York), with a pre-registered addendum (E1).
 
-This package is a **local release candidate**. Copyright and authorship: Zachary Marvin. The public repository URL is not set yet (TODO: GitHub URL, to be filled in at push time). This copy has not been pushed and nothing has been posted from this machine.
+Public release. Copyright and authorship: Zachary Marvin. The public repository is [https://github.com/zacharymarvin12-cmyk/grid-peak-forecast-bias](https://github.com/zacharymarvin12-cmyk/grid-peak-forecast-bias).
 
 **This is an association, not a causal estimate.** It does not explain the fleet-wide rise in peak under-forecasting and does not identify a mechanism. It is not a forecasting product.
 
@@ -26,9 +26,9 @@ Point estimate: split-half IV −0.31 [−0.56, −0.14]; half-matched D9 −0.2
 | Path | Role |
 |---|---|
 | `paper/note.pdf`, `paper/note.tex`, `paper/note.md`, `paper/references.bib` | Public note: a licence-cleaned rebuild of the reviewed note (5 pages). |
-| `paper/RELEASE_EDITS.diff` | Every change from the reviewed note: author, licence line, and "internal / not for circulation" banners. No number changed. |
+| `paper/RELEASE_EDITS.diff` | Every change from the reviewed note: author, licence line, "internal / not for circulation" banners, and lab-machine paths replaced by repo-relative paths. No number changed. |
 | `paper/build.sh` | PDF rebuild with tectonic from your `PATH`. |
-| `ERRATA.md`, `errata/` | Two Critic-cleared errata recorded after the freeze, shipped verbatim, with a rerun script. |
+| `ERRATA.md`, `errata/` | Two errata cleared by an independent reviewer, recorded after the freeze, shipped verbatim, with a rerun script. |
 | `repro-bundle/` | The frozen, reviewed reproduction bundle: code, hash registers, pre-registration, amendments, frozen outputs, tests. |
 | `repro-bundle/RESTORED_DATA.tsv` | The 21 EIA-930 files of the main analysis (2016 H1–2026 H1, 861 MB as CSV): sha256, size and EIA URL. Not in git; restored by `scripts/fetch_data.sh`. |
 | `repro-bundle/lab/ba_peak_bias_growth/depth/data/EIA930_BALANCE_2026_Jul_Dec.csv.gz` | The 2026 H2 file read by addendum E1 (6.8 MB compressed, 37 MB as CSV), shipped because EIA has since revised it upstream. |
@@ -62,7 +62,9 @@ Two offline builds of the shipped sources were byte-identical (sha256 in `MANIFE
 
 ## Historical labels inside repro-bundle/
 
-`repro-bundle/` is kept byte-identical (apart from the one-line manifest gate in `run_all.sh`, see `scripts/run_all.sh.diff`) so its hash gates and the frozen-stage reruns still pass. Those files are not the public paper. Their old "internal only", "licence TBD" and "do not publish" banners are historical and are superseded by this package's `LICENSE`, `LICENSE-paper` and `NOTICE`. They also contain the lab's internal role names (for example "Critic" for the reviewing agent; the reviews were done by AI agents) and `/workspace/lab` path literals, which `repro-bundle/tools/pathshim` rewrites in memory at run time.
+`repro-bundle/` is kept byte-identical (apart from the one-line manifest gate in `run_all.sh`, see `scripts/run_all.sh.diff`) so its hash gates and the frozen-stage reruns still pass. Those files are not the public paper. Their old "internal only", "licence TBD" and "do not publish" banners are historical and are superseded by this package's `LICENSE`, `LICENSE-paper` and `NOTICE`. They also contain the lab's internal role labels for its AI agents (the reviews were done by AI agents; this README and the public note use neutral wording such as "an independent reviewer") and absolute lab-machine path literals, which `repro-bundle/tools/pathshim` rewrites in memory at run time.
+
+**Provenance note.** Internal lab identifiers remain in the frozen record under `repro-bundle/` for hash integrity: internal agent role labels and absolute lab-machine paths. No internal agent ids or storage ids were found there, and none appear in any file outside `repro-bundle/`.
 
 ## Limitations
 

@@ -15,9 +15,12 @@
 @@ -14 +15 @@
 -BA-specific acceleration of contemporaneous base-load growth is associated with more negative day-ahead peak bias. The observed within-BA slope is about −0.2 to −0.3 pp per %/yr of 2-year base-load growth (split-half IV −0.31 [−0.56, −0.14]; half-matched D9 −0.22 [−0.40, −0.08]). The result does not explain the fleet-wide rise in peak under-forecasting and does not identify a mechanism. An addendum (Section 5) records a pre-registered follow-up whose formal call is **KILL**: after each BA's published forecast is corrected by its own median error over the previous 60 days, no slope steeper than about −0.05 pp per %/yr remains (n=45). $0 was spent. Nothing here is for circulation.
 +BA-specific acceleration of contemporaneous base-load growth is associated with more negative day-ahead peak bias. The observed within-BA slope is about −0.2 to −0.3 pp per %/yr of 2-year base-load growth (split-half IV −0.31 [−0.56, −0.14]; half-matched D9 −0.22 [−0.40, −0.08]). The result does not explain the fleet-wide rise in peak under-forecasting and does not identify a mechanism. An addendum (Section 5) records a pre-registered follow-up whose formal call is **KILL**: after each BA's published forecast is corrected by its own median error over the previous 60 days, no slope steeper than about −0.05 pp per %/yr remains (n=45). $0 was spent.
+@@ -90 +91 @@
+-A hard-coded path blocks clean replication. The run scripts set `R` to the absolute project folder under `/workspace/lab/`, so a copy executed from another directory still reads and verifies the lab paths. A one-line relative-path change was not applied, because the scripts are hash-frozen.
++A hard-coded path blocks clean replication. The run scripts set `R` to the absolute project folder on the lab machine, so a copy executed from another directory still reads and verifies the lab paths. A one-line relative-path change was not applied, because the scripts are hash-frozen.
 @@ -117 +118 @@
 -Code, frozen manifests, EIA-930 files, and results live in the project folder `ba_peak_bias_growth` under `/workspace/lab/`. Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. The note is internal only and is not for circulation.
-+Code, frozen manifests, EIA-930 files, and results live in the project folder `ba_peak_bias_growth` under `/workspace/lab/`. Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. Code: MIT. Paper: CC BY 4.0. Copyright © 2026 Zachary Marvin.
++Code, frozen manifests, EIA-930 files, and results live in the project folder `repro-bundle/lab/ba_peak_bias_growth/` of this package (the EIA data files are restored there by `scripts/fetch_data.sh`). Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. Code: MIT. Paper: CC BY 4.0. Copyright © 2026 Zachary Marvin.
 --- repro-bundle/note.tex
 +++ paper/note.tex
 @@ -3,2 +3,2 @@
@@ -45,6 +48,14 @@
 @@ -69 +69 @@
 -\%/yr remains ($n=45$). \$0 was spent. Nothing here is for circulation.
 +\%/yr remains ($n=45$). \$0 was spent.
+@@ -314,2 +314 @@
+-\texttt{R} to the absolute project folder under
+-\texttt{/workspace/lab/}, so a copy executed from another directory
++\texttt{R} to the absolute project folder on the lab machine, so a copy executed from another directory
+@@ -401 +400,2 @@
+-project folder \texttt{ba\_peak\_bias\_growth} under \texttt{/workspace/lab/}.
++project folder \path{repro-bundle/lab/ba_peak_bias_growth/} of this package
++(the EIA data files are restored there by \path{scripts/fetch_data.sh}).
 @@ -410,2 +410,2 @@
 -with tectonic 0.17.0. No paid service was used. \$0 was spent. The
 -note is internal only and is not for circulation.

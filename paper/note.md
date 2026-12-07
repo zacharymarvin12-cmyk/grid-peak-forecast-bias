@@ -88,7 +88,7 @@ The primary point estimate is −0.31, but the interval's upper end (−0.136) i
 
 P10 is an unverified proxy for base load. It has not been checked against any load registry and can move for reasons other than flat large loads.
 
-A hard-coded path blocks clean replication. The run scripts set `R` to the absolute project folder under `/workspace/lab/`, so a copy executed from another directory still reads and verifies the lab paths. A one-line relative-path change was not applied, because the scripts are hash-frozen.
+A hard-coded path blocks clean replication. The run scripts set `R` to the absolute project folder on the lab machine, so a copy executed from another directory still reads and verifies the lab paths. A one-line relative-path change was not applied, because the scripts are hash-frozen.
 
 
 ## 5. Addendum: recency-corrected published forecasts
@@ -115,7 +115,7 @@ No mechanism is identified. A trailing 60-day self-correction removes a growth-l
 
 ## 6. Reproducibility
 
-Code, frozen manifests, EIA-930 files, and results live in the project folder `ba_peak_bias_growth` under `/workspace/lab/`. Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. Code: MIT. Paper: CC BY 4.0. Copyright © 2026 Zachary Marvin.
+Code, frozen manifests, EIA-930 files, and results live in the project folder `repro-bundle/lab/ba_peak_bias_growth/` of this package (the EIA data files are restored there by `scripts/fetch_data.sh`). Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. Code: MIT. Paper: CC BY 4.0. Copyright © 2026 Zachary Marvin.
 
 β_published on the same 45 BAs (−0.321 in Table 4) is not a field in `depth/outputs/e1_results.json`. It is recovered as `primary[0] − descriptive_delta_beta_corr_minus_op[0]` = −0.3212696…, which rounds to the table value −0.321. Equivalently, it is the split-half IV slope of the uncorrected published-forecast annual daily-peak bias `Yop` computed in `depth/code/run_e1.py` lines 38–45 on those 45 BAs with Hour Numbers 1–24 (BA-cluster percentile bootstrap, B = 5000, seed 20261119). A check of that difference on the frozen JSON reproduces −0.3212696093542331 and does not change the value used in the note.
 

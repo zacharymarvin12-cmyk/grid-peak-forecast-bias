@@ -311,8 +311,7 @@ against any load registry and can move for reasons other than flat
 large loads.
 
 A hard-coded path blocks clean replication. The run scripts set
-\texttt{R} to the absolute project folder under
-\texttt{/workspace/lab/}, so a copy executed from another directory
+\texttt{R} to the absolute project folder on the lab machine, so a copy executed from another directory
 still reads and verifies the lab paths. A one-line relative-path
 change was not applied, because the scripts are hash-frozen.
 
@@ -398,7 +397,8 @@ in any mechanism is \textbf{LOW}.
 \section{Reproducibility}
 \label{sec:repro}
 Code, frozen manifests, EIA-930 files, and results live in the
-project folder \texttt{ba\_peak\_bias\_growth} under \texttt{/workspace/lab/}.
+project folder \path{repro-bundle/lab/ba_peak_bias_growth/} of this package
+(the EIA data files are restored there by \path{scripts/fetch_data.sh}).
 Authority for the
 estimates in Sections~\ref{sec:results}--\ref{sec:limitations} is
 \texttt{outputs/results.json} (official) or

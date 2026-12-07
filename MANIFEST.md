@@ -1,6 +1,6 @@
 # MANIFEST
 
-Local release candidate of the base-load growth / day-ahead peak bias note. Copyright © 2026 Zachary Marvin.
+Public release of the base-load growth / day-ahead peak bias note. Copyright © 2026 Zachary Marvin.
 Code: MIT (`LICENSE`). Paper: CC BY 4.0 (`LICENSE-paper`). Every file's sha256 is in `SHA256SUMS`.
 
 ## Provenance
@@ -9,8 +9,8 @@ Code: MIT (`LICENSE`). Paper: CC BY 4.0 (`LICENSE-paper`). Every file's sha256 i
 |---|---|
 | Frozen bundle (source of `repro-bundle/`) | `ba_peak_bias_growth/paper/bundle/`, MANIFEST.sha256 sha256 `72e592e22c7ff7d041953f595757f8d960f2d69414cc12a0e17a06f2a00894aa` (130 files, all verified OK before copying) |
 | Reviewed note PDF (frozen) | `49dddd000adb87f78da56527be350000ada6bf68b495931f6731143cb7849a8e` (5 pages) |
-| Public note PDF (`paper/note.pdf`) | `cf4c5d7e7c17d76905377cef203ee6e387a68d3dafc66e9920dc476fc1f76883` (5 pages; SOURCE_DATE_EPOCH=1796662800; two builds byte-identical) |
-| Public note sources | `paper/note.md` `ace356465aaaa6400871b41725f24114ae811dc04b18f3ab8378f5d09f39ac42`, `paper/note.tex` `2e0ab0c4b795bdd1e4355f743a770174552f8641ac07e28eef60f2bf7bbbe45f` |
+| Public note PDF (`paper/note.pdf`) | `0544dafbdc9451d590cddfebfe4bf8618232f08c28e435b2605fbc77979b183e` (5 pages; SOURCE_DATE_EPOCH=1796662800; two builds byte-identical) |
+| Public note sources | `paper/note.md` `53b368e5453c46384beb5fea38d1d23033067179c32b338499b8ce61f9fed99f`, `paper/note.tex` `156881d789ce6a2832b3a36c0a2f561efb381d0ef200b96e6053f57b45ef2b1e` |
 | Errata | `errata/` copied verbatim from the project's Critic-cleared errata folder (`errata/ERRATA.sha256`) |
 
 ## Differences from the frozen bundle
