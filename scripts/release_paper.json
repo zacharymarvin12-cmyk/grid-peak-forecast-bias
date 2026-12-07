@@ -1,0 +1,5 @@
+{
+ "text_pairs": [["paper/note.md", "repro-bundle/note.md"], ["paper/note.tex", "repro-bundle/note.tex"]],
+ "pdf_pair": ["paper/note.pdf", "repro-bundle/note.pdf"],
+ "allowed_added_numbers": ["2026", "4.0", "4"]
+}

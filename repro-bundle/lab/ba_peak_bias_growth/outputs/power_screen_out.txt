@@ -1,0 +1,84 @@
+=== POWER SCREEN: peakbias-beta SE=0.096 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.096
+MDE (2.8×SE) = 0.2688
+CI half-width (1.96×SE) = 0.1882
+checks:
+  [FAIL] threshold -0.25: stat=0.2688 vs line=0.25  factor=1.08
+  [FAIL] margin 0.25 (MDE): stat=0.2688 vs line=0.25  factor=1.08
+  [PASS] margin 0.25 (INCONCLUSIVE half-width): stat=0.1882 vs line=0.25  factor=0.75
+concentration (n=49): top1=0.175  top5=0.554  top10=0.769  Kish n_eff=12.4
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(INCONCLUSIVE|true=0.0)=0.482  P(PIVOT|true=0.0)=0.508  P(CONFIRMED|true=0.0)=0.005  P(KILL|true=0.0)=0.005
+  P(CONFIRMED|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.491  P(INCONCLUSIVE|true=-0.25)=0.023
+  P(CONFIRMED|true=-0.5)=0.995  P(PIVOT|true=-0.5)=0.005
+suggested re-scope: line_for_mde=0.3
+VERDICT: RESCOPE
+reason: As written the design is underpowered, but the stated rescope_to lines would pass.
+=== END POWER SCREEN ===
+=====
+=== POWER SCREEN: peakbias-beta SE=0.13 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.13
+MDE (2.8×SE) = 0.364
+CI half-width (1.96×SE) = 0.2548
+checks:
+  [FAIL] threshold -0.25: stat=0.364 vs line=0.25  factor=1.46
+  [FAIL] margin 0.25 (MDE): stat=0.364 vs line=0.25  factor=1.46
+  [FAIL] margin 0.25 (INCONCLUSIVE half-width): stat=0.2548 vs line=0.25  factor=1.02
+concentration (n=49): top1=0.175  top5=0.554  top10=0.769  Kish n_eff=12.4
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.952  P(CONFIRMED|true=0.0)=0.025  P(KILL|true=0.0)=0.023
+  P(CONFIRMED|true=-0.25)=0.472  P(PIVOT|true=-0.25)=0.528
+  P(CONFIRMED|true=-0.5)=0.972  P(PIVOT|true=-0.5)=0.028
+suggested re-scope: line_for_mde=0.4, margin_for_inconclusive=0.3
+VERDICT: RESCOPE
+reason: As written the design is underpowered, but the stated rescope_to lines would pass.
+=== END POWER SCREEN ===
+=====
+=== POWER SCREEN: peakbias-beta SE=0.169 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.169
+MDE (2.8×SE) = 0.4732
+CI half-width (1.96×SE) = 0.3312
+checks:
+  [FAIL] threshold -0.25: stat=0.4732 vs line=0.25  factor=1.89
+  [FAIL] margin 0.25 (MDE): stat=0.4732 vs line=0.25  factor=1.89
+  [FAIL] margin 0.25 (INCONCLUSIVE half-width): stat=0.3312 vs line=0.25  factor=1.32
+concentration (n=49): top1=0.175  top5=0.554  top10=0.769  Kish n_eff=12.4
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.952  P(CONFIRMED|true=0.0)=0.025  P(KILL|true=0.0)=0.023
+  P(CONFIRMED|true=-0.25)=0.299  P(PIVOT|true=-0.25)=0.701
+  P(CONFIRMED|true=-0.5)=0.834  P(PIVOT|true=-0.5)=0.166
+suggested re-scope: line_for_mde=0.5, margin_for_inconclusive=0.4
+VERDICT: RESCOPE
+reason: As written the design is underpowered, but the stated rescope_to lines would pass.
+=== END POWER SCREEN ===
+=====
+=== POWER SCREEN: peakbias-beta SE=0.253 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.253
+MDE (2.8×SE) = 0.7084
+CI half-width (1.96×SE) = 0.4959
+checks:
+  [FAIL] threshold -0.25: stat=0.7084 vs line=0.25  factor=2.83
+  [FAIL] margin 0.25 (MDE): stat=0.7084 vs line=0.25  factor=2.83
+  [FAIL] margin 0.25 (INCONCLUSIVE half-width): stat=0.4959 vs line=0.25  factor=1.98
+concentration (n=49): top1=0.175  top5=0.554  top10=0.769  Kish n_eff=12.4
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.952  P(CONFIRMED|true=0.0)=0.025  P(KILL|true=0.0)=0.023
+  P(PIVOT|true=-0.25)=0.841  P(CONFIRMED|true=-0.25)=0.158  P(KILL|true=-0.25)=0.001
+  P(CONFIRMED|true=-0.5)=0.494  P(PIVOT|true=-0.5)=0.506
+suggested re-scope: line_for_mde=0.8, margin_for_inconclusive=0.5
+VERDICT: KILL-UNDERPOWERED
+reason: MDE or required size exceeds every line by a factor 2.83 > 2.00; a re-scope would break the claim or is not obtainable.
+=== END POWER SCREEN ===
+=====

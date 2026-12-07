@@ -1,0 +1,8 @@
+{
+ "n_ba": 46,
+ "T": 6,
+ "r_within_halves": 0.2938532330738481,
+ "spearman_brown": 0.45422962290047636,
+ "noise_share_lower_bound": 0.5457703770995237,
+ "note": "descriptive only; not an input to decide(); lambda remains unidentified"
+}

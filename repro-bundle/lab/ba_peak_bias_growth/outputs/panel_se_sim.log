@@ -1,0 +1,5 @@
+main {'sigma': 0.7845, 'rho': 0.0, 'het': False, 'boot_se': 0.0145, 'mc_sd': 0.016, 'se_used': 0.016, 'mde': 0.0449}
+cons {'sigma': 0.9185, 'rho': 0.5, 'het': True, 'boot_se': 0.0216, 'mc_sd': 0.0259, 'se_used': 0.0259, 'mde': 0.0726}
+extra_rho0.8 {'sigma': 0.9185, 'rho': 0.8, 'het': True, 'boot_se': 0.0148, 'mc_sd': 0.0183, 'se_used': 0.0183, 'mde': 0.0511}
+robust {'sigma': 0.5753, 'rho': 0.0, 'het': False, 'boot_se': 0.0109, 'mc_sd': 0.0108, 'se_used': 0.0109, 'mde': 0.0305}
+cpu_s 6.858784999999999

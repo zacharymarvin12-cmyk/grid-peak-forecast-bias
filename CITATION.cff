@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or note, please cite it as below."
+title: "Contemporaneous Base-Load Growth and Day-Ahead Peak Forecast Bias at U.S. Balancing Authorities, 2020-25"
+type: software
+authors:
+  - family-names: Marvin
+    given-names: Zachary
+license: MIT
+date-released: "2026-12-07"
+year: 2026
+# TODO at push time: add url and repository-code (GitHub URL not set in this local release candidate).
+# The note text is licensed CC BY 4.0 (see LICENSE-paper); this file records the software licence (MIT).

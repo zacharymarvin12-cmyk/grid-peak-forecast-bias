@@ -1,0 +1,32 @@
+=== POWER SCREEN: IV-p10roll2 SE=0.0280 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.028
+MDE (2.8×SE) = 0.0784
+CI half-width (1.96×SE) = 0.05488
+checks:
+  [PASS] threshold -0.25: stat=0.0784 vs line=0.25  factor=0.31
+  [PASS] margin 0.25 (MDE): stat=0.0784 vs line=0.25  factor=0.31
+  [PASS] margin 0.25 (INCONCLUSIVE half-width): stat=0.05488 vs line=0.25  factor=0.22
+operating characteristics (Wald simulation):
+  P(INCONCLUSIVE|true=0.0)=1.000
+  P(INCONCLUSIVE|true=-0.125)=0.994  P(PIVOT|true=-0.125)=0.006
+  P(CONFIRMED|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.490  P(INCONCLUSIVE|true=-0.25)=0.023
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: IV-p10roll2 SE=0.0598 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0598
+MDE (2.8×SE) = 0.1674
+CI half-width (1.96×SE) = 0.1172
+checks:
+  [PASS] threshold -0.25: stat=0.1674 vs line=0.25  factor=0.67
+  [PASS] margin 0.25 (MDE): stat=0.1674 vs line=0.25  factor=0.67
+  [PASS] margin 0.25 (INCONCLUSIVE half-width): stat=0.1172 vs line=0.25  factor=0.47
+operating characteristics (Wald simulation):
+  P(INCONCLUSIVE|true=0.0)=0.978  P(PIVOT|true=0.0)=0.022
+  P(PIVOT|true=-0.125)=0.416  P(INCONCLUSIVE|true=-0.125)=0.566  P(CONFIRMED|true=-0.125)=0.018
+  P(CONFIRMED|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.490  P(INCONCLUSIVE|true=-0.25)=0.023
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===

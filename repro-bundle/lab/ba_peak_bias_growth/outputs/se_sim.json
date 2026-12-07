@@ -1,0 +1,26 @@
+{
+ "primary_sd1.43|normal": {
+  "boot_se_median": 0.09268435161771761,
+  "mc_sd_beta": 0.09601062459473465
+ },
+ "primary_sd1.43|t3": {
+  "boot_se_median": 0.07631683884967715,
+  "mc_sd_beta": 0.08442674405023771
+ },
+ "primary_sd1.43|hetero_lev": {
+  "boot_se_median": 0.12469980762685404,
+  "mc_sd_beta": 0.13049428324509435
+ },
+ "rw_sd2.58|normal": {
+  "boot_se_median": 0.1611992605652666,
+  "mc_sd_beta": 0.1620393778138786
+ },
+ "rw_sd2.58|t3": {
+  "boot_se_median": 0.14125141391354762,
+  "mc_sd_beta": 0.16703945897777628
+ },
+ "rw_sd2.58|hetero_lev": {
+  "boot_se_median": 0.22648518335069753,
+  "mc_sd_beta": 0.25294054115545334
+ }
+}

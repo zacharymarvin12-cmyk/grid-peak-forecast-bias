@@ -1,0 +1,28 @@
+=== POWER SCREEN: E1 beta_corr, within-BA shuffle-null SE (2000 reps) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.015477
+MDE (2.8×SE) = 0.04334
+CI half-width (1.96×SE) = 0.03033
+checks:
+  [PASS] threshold -0.17: stat=0.04334 vs line=0.17  factor=0.25
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(GO|true=-0.17)=0.487  P(PIVOT|true=-0.17)=0.513
+  P(GO|true=-0.312)=1.000
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: E1 beta_corr, shuffle SE x 3.01 (primary boot/shuffle ratio), conservative ===
+source: given   scale: additive   seed: 20261116
+SE = 0.04658
+MDE (2.8×SE) = 0.1304
+CI half-width (1.96×SE) = 0.0913
+checks:
+  [PASS] threshold -0.17: stat=0.1304 vs line=0.17  factor=0.77
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(GO|true=-0.17)=0.487  P(PIVOT|true=-0.17)=0.513
+  P(GO|true=-0.312)=0.999  P(PIVOT|true=-0.312)=0.001
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===

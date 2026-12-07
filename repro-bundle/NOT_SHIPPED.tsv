@@ -1,0 +1,8 @@
+sha256	bytes	path	reason	source
+78a0565e0f8634dc6a3b5c620faa416e7fc2f620d4fd7b8781d7e62d1f8cc401	57887	lab/ba_peak_bias_growth/depth/data/isd_sample_722590-03927-2025.gz	NOAA ISD-Lite download-check sample; not read by any analysis; terms not verified	https://noaa-isd-pds.s3.amazonaws.com/isd-lite/data/2025/722590-03927-2025.gz
+ccaa1b224400b8dd063ccc0aa077093a14a0dafb5c4c54605a5c7b32889dc347	11694	lab/ba_peak_bias_growth/depth/priorart/cg_note3_README.md	third-party prior-art document (cited, not redistributed)	https://doi.org/10.5281/zenodo.23327590
+932ced78d3b074338886393391b944ec621078598d33756c09585abe23b11f70	54237	lab/ba_peak_bias_growth/depth/priorart/w.txt	third-party prior-art document (cited, not redistributed)	see DEPTH_PLAN.md
+30c84cdd848643e9fa54fcb873f6d243a42367568abaf885910c050cd119868e	2369270	lab/ba_peak_bias_growth/depth/priorart/worms_26_01.pdf	third-party prior-art document (cited, not redistributed)	see DEPTH_PLAN.md
+50b8db60d26f53b8b2b48845e5732001433ad5f313e4b4826bb8c3c24a9a1cc5	42939	lab/ba_peak_bias_growth/priorart/arxiv_2610.14264.html	third-party prior-art document (cited, not redistributed)	https://arxiv.org/abs/2610.14264
+988c75702c14d8ce4868bcbe278b54c22726367aff4910a75efe702f66a4071c	312323	lab/ba_peak_bias_growth/priorart/cg_note01.pdf	third-party prior-art document (cited, not redistributed)	https://doi.org/10.5281/zenodo.22883589
+66d603848b2bb827ee83fe3ccf3a3b193e984bd6df36628692f95b33790f21d7	31962	lab/ba_peak_bias_growth/priorart/cg_note01.txt	third-party prior-art document (cited, not redistributed)	text extract of cg_note01.pdf

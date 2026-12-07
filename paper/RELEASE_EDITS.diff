@@ -1,0 +1,52 @@
+--- repro-bundle/note.md
++++ paper/note.md
+@@ -3 +3 @@
+-**Autonomous Research Lab**  
++**Zachary Marvin**  
+@@ -5,2 +5,3 @@
+-**INTERNAL ONLY · Formal call: GO (association only)**  
+-**Addendum E1: formal call KILL (recency correction) · Not for circulation**
++**Formal call: GO (association only)**  
++**Addendum E1: formal call KILL (recency correction)**  
++**Code: MIT. Paper: CC BY 4.0.** Copyright © 2026 Zachary Marvin.
+@@ -10 +11 @@
+-This internal note records a pre-registered test of whether balancing-authority (BA) day-ahead peak forecast bias moves with that BA's own contemporaneous base-load growth. The formal call is **GO**, accepted as an **association only**. The headline is:
++This note records a pre-registered test of whether balancing-authority (BA) day-ahead peak forecast bias moves with that BA's own contemporaneous base-load growth. The formal call is **GO**, accepted as an **association only**. The headline is:
+@@ -14 +15 @@
+-BA-specific acceleration of contemporaneous base-load growth is associated with more negative day-ahead peak bias. The observed within-BA slope is about −0.2 to −0.3 pp per %/yr of 2-year base-load growth (split-half IV −0.31 [−0.56, −0.14]; half-matched D9 −0.22 [−0.40, −0.08]). The result does not explain the fleet-wide rise in peak under-forecasting and does not identify a mechanism. An addendum (Section 5) records a pre-registered follow-up whose formal call is **KILL**: after each BA's published forecast is corrected by its own median error over the previous 60 days, no slope steeper than about −0.05 pp per %/yr remains (n=45). $0 was spent. Nothing here is for circulation.
++BA-specific acceleration of contemporaneous base-load growth is associated with more negative day-ahead peak bias. The observed within-BA slope is about −0.2 to −0.3 pp per %/yr of 2-year base-load growth (split-half IV −0.31 [−0.56, −0.14]; half-matched D9 −0.22 [−0.40, −0.08]). The result does not explain the fleet-wide rise in peak under-forecasting and does not identify a mechanism. An addendum (Section 5) records a pre-registered follow-up whose formal call is **KILL**: after each BA's published forecast is corrected by its own median error over the previous 60 days, no slope steeper than about −0.05 pp per %/yr remains (n=45). $0 was spent.
+@@ -117 +118 @@
+-Code, frozen manifests, EIA-930 files, and results live in the project folder `ba_peak_bias_growth` under `/workspace/lab/`. Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. The note is internal only and is not for circulation.
++Code, frozen manifests, EIA-930 files, and results live in the project folder `ba_peak_bias_growth` under `/workspace/lab/`. Authority for the estimates in Sections 3–4 is `outputs/results.json` (official) or `outputs/results_shuffle.json` (null). Authority for Section 5 is `depth/outputs/e1_results.json`. Exposure scale and reliability figures are logged in the accompanying number check. The official run used seed 20261119 and B = 5000. This note was built with tectonic 0.17.0. No paid service was used. $0 was spent. Code: MIT. Paper: CC BY 4.0. Copyright © 2026 Zachary Marvin.
+--- repro-bundle/note.tex
++++ paper/note.tex
+@@ -3,2 +3,2 @@
+-% ba_peak_bias_growth internal GO (association only) note.
+-% INTERNAL ONLY. Free engines (tectonic at /usr/local/bin/tectonic). $0.
++% ba_peak_bias_growth GO (association only) note.
++% Code: MIT. Paper: CC BY 4.0. Copyright (c) 2026 Zachary Marvin. Free engines (tectonic). $0.
+@@ -31,2 +31,2 @@
+-  pdfauthor={Autonomous Research Lab},
+-  pdfkeywords={INTERNAL ONLY, association only}
++  pdfauthor={Zachary Marvin},
++  pdfkeywords={association only}
+@@ -37 +37 @@
+-\author{Autonomous Research Lab}
++\author{Zachary Marvin}
+@@ -39 +39 @@
+-\large INTERNAL ONLY \textperiodcentered\ Formal call: GO (association only)\\
++\large Formal call: GO (association only)\\
+@@ -41 +41 @@
+-\large Not for circulation}
++\normalsize\textbf{Code: MIT. Paper: CC BY 4.0.} Copyright \textcopyright{} 2026 Zachary Marvin}
+@@ -47 +47 @@
+-This internal note records a pre-registered test of whether
++This note records a pre-registered test of whether
+@@ -69 +69 @@
+-\%/yr remains ($n=45$). \$0 was spent. Nothing here is for circulation.
++\%/yr remains ($n=45$). \$0 was spent.
+@@ -410,2 +410,2 @@
+-with tectonic 0.17.0. No paid service was used. \$0 was spent. The
+-note is internal only and is not for circulation.
++with tectonic 0.17.0. No paid service was used. \$0 was spent. Code: MIT.
++Paper: CC BY 4.0. Copyright \textcopyright{} 2026 Zachary Marvin.

@@ -1,0 +1,96 @@
+E1_PREREG_SHA256 8690def13f1cf6ad70b65ccd8d37de78e84d4dd8edbd4ab152d92751b235678f OK
+MANIFEST_E1 hash OK
+files checked: 25 mismatched: 0
+depth/code/run_e1.py:43: RuntimeWarning: invalid value encountered in subtract
+  pk = np.where(n >= 20, 100 * (mx_f - mx_d) / np.where(n >= 20, mx_d, 1), np.nan); Yop.append(annual_mean(pk, yrs, YRS))
+{
+ "gate": {
+  "call": "KILL",
+  "qualifier": null,
+  "primary": [
+   -0.023547480465090326,
+   -0.054155844974871616,
+   0.010668020900595111,
+   0
+  ],
+  "guards": {
+   "S1_pjm_df_lag1h": [
+    -0.01165586553134013,
+    -0.035917201622034794,
+    0.018987849742698397,
+    0
+   ],
+   "S2_caiso_d_plus1h": [
+    -0.011631133848936638,
+    -0.03580073306273456,
+    0.019153058605103614,
+    0
+   ],
+   "S3_caiso_d_minus1h": [
+    -0.011090588366569093,
+    -0.03554011164190978,
+    0.020200423747720048,
+    0
+   ],
+   "S4_drop_pjm_caiso": [
+    0.007599004231945223,
+    -0.01830480053908752,
+    0.02963058507647302,
+    0
+   ]
+  }
+ },
+ "n_ba": 45,
+ "dropped": [
+  "JEA"
+ ],
+ "first_stage_F_cluster_min": 68.07454952850829,
+ "primary": [
+  -0.001836414460932169,
+  -0.046854202629513064,
+  0.05421539051867567,
+  0
+ ],
+ "guards": {
+  "S1_pjm_df_lag1h": [
+   -0.0010967231311612342,
+   -0.046423131596597354,
+   0.05527865331586446,
+   0
+  ],
+  "S2_caiso_d_plus1h": [
+   -0.0018083131018726546,
+   -0.0468456669142998,
+   0.05412159258312574,
+   0
+  ],
+  "S3_caiso_d_minus1h": [
+   -0.0019196730385789723,
+   -0.04691645524314644,
+   0.05396216331131267,
+   0
+  ],
+  "S4_drop_pjm_caiso": [
+   -0.0032165900164647576,
+   -0.04662558910417148,
+   0.05350482985350747,
+   0
+  ]
+ },
+ "call": "KILL",
+ "qualifier": null,
+ "reasons": [
+  "CI_lo>-0.17; all guards pass"
+ ],
+ "wording": "The trailing 60-day self-correction leaves no observed within-BA slope steeper than -0.17 pp per %/yr (95% CI lower end > -0.17), about half the accepted -0.312. On the observed scale, recency correction removes roughly half or more of the growth-linked peak bias; the CI does not exclude 0. No claim about the true slope.",
+ "descriptive_delta_beta_corr_minus_op": [
+  0.3194331948933009,
+  0.12132239973211187,
+  0.5966077474265958,
+  0
+ ],
+ "descriptive_note": "Delta-beta is descriptive only; never say the slope halves.",
+ "cpu_s": 69.061735004,
+ "wall_s": 69.34185028076172
+}
+TIMING cpu_s 70.178436 wall_s 70.44682455062866 maxrss_MB 523.6015625

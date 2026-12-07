@@ -1,0 +1,19 @@
+{
+ "n_ba": 45,
+ "dropped": [
+  "JEA"
+ ],
+ "n_rep": 2000,
+ "se_shuffle": 0.015476640059525268,
+ "null_q025": -0.030621592924912545,
+ "null_q975": 0.03023829232869353,
+ "n_nonfinite": 0,
+ "crosscheck_cluster_boot_on_one_shuffle": {
+  "B": 2000,
+  "ci_halfwidth_over_1_96": 0.011887915261472176,
+  "skipped": 0
+ },
+ "cpu_s": 11.173931539,
+ "wall_s": 11.176409244537354,
+ "maxrss_MB": 523.453125
+}

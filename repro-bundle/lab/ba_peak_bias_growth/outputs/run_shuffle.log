@@ -1,0 +1,234 @@
+slice dd04f8ed097b52cacfbd87e5fc5b20d6cefe9e5e035815d442933dfa1f20c738 recorded dd04f8ed097b52cacfbd87e5fc5b20d6cefe9e5e035815d442933dfa1f20c738 OK
+code/decide.py changed since v0 (see Amendment 1 manifest)
+code/panel_lib.py changed since v0 (see Amendment 1 manifest)
+code/run_outcomes.py changed since v0 (see Amendment 1 manifest)
+outputs/panel_elig.json v0-match
+tests/test_decide.py changed since v0 (see Amendment 1 manifest)
+prereg slice OK
+amendment1 slice 1af673fa2d871389fd15c478e7928a8f7be063fdb8144e5f6166f45cca3fe08f OK
+manifest hash OK
+code/decide.py changed since A1 (see Amendment 2 manifest)
+code/panel_lib.py changed since A1 (see Amendment 2 manifest)
+code/run_outcomes.py changed since A1 (see Amendment 2 manifest)
+outputs/panel_elig.json A1-match
+tests/test_decide.py changed since A1 (see Amendment 2 manifest)
+code/verify_prereg_hash.py A1-match
+code/verify_amendment1_hash.py changed since A1 (see Amendment 2 manifest)
+code/x_split_half.py A1-match
+outputs/x_split_half.json A1-match
+PREREG_SHA256 dd04f8ed097b52cacfbd87e5fc5b20d6cefe9e5e035815d442933dfa1f20c738 OK
+AMENDMENT1_SHA256 1af673fa2d871389fd15c478e7928a8f7be063fdb8144e5f6166f45cca3fe08f OK
+AMENDMENT2_SHA256 ab22319951457c33d754f8328b2443b32f46038d33bb820be0e74bd68fcbf952 OK
+manifest2 hash OK
+code/decide.py changed since A2 (see Amendment 3 manifest)
+code/panel_lib.py changed since A2 (see Amendment 3 manifest)
+code/run_outcomes.py changed since A2 (see Amendment 3 manifest)
+outputs/panel_elig.json A2-match
+tests/test_decide.py changed since A2 (see Amendment 3 manifest)
+code/verify_prereg_hash.py A2-match
+code/verify_amendment1_hash.py A2-match
+code/verify_amendment2_hash.py changed since A2 (see Amendment 3 manifest)
+code/eiv_exposures.py A2-match
+code/eiv_screen.py A2-match
+code/eiv_oc.py A2-match
+outputs/eiv_exposures.npz A2-match
+outputs/eiv_screen.json A2-match
+outputs/eiv_oc.json A2-match
+outputs/x_split_half.json A2-match
+code/superseded/run_outcomes_amend1.py A2-match
+PREREG_SHA256 dd04f8ed097b52cacfbd87e5fc5b20d6cefe9e5e035815d442933dfa1f20c738 OK
+AMENDMENT1_SHA256 1af673fa2d871389fd15c478e7928a8f7be063fdb8144e5f6166f45cca3fe08f OK
+AMENDMENT2_SHA256 ab22319951457c33d754f8328b2443b32f46038d33bb820be0e74bd68fcbf952 OK
+AMENDMENT3_SHA256 53160f21cdf82eadbccdfb064c1bd35577d70b8f80e1a7531e421ec1d2d65104 OK
+manifest3 hash OK
+code/decide.py OK
+code/panel_lib.py OK
+code/run_outcomes.py OK
+outputs/panel_elig.json OK
+tests/test_decide.py OK
+code/verify_prereg_hash.py OK
+code/verify_amendment1_hash.py OK
+code/verify_amendment2_hash.py OK
+code/verify_amendment3_hash.py OK
+code/eiv_exposures.py OK
+code/eiv_screen.py OK
+code/eiv_oc.py OK
+outputs/eiv_exposures.npz OK
+outputs/eiv_screen.json OK
+outputs/eiv_oc.json OK
+outputs/x_split_half.json OK
+code/superseded/run_outcomes_amend1.py OK
+data/EIA930_BALANCE_2016_Jan_Jun.csv OK
+data/EIA930_BALANCE_2016_Jul_Dec.csv OK
+data/EIA930_BALANCE_2017_Jan_Jun.csv OK
+data/EIA930_BALANCE_2017_Jul_Dec.csv OK
+data/EIA930_BALANCE_2018_Jan_Jun.csv OK
+data/EIA930_BALANCE_2018_Jul_Dec.csv OK
+data/EIA930_BALANCE_2019_Jan_Jun.csv OK
+data/EIA930_BALANCE_2019_Jul_Dec.csv OK
+data/EIA930_BALANCE_2020_Jan_Jun.csv OK
+data/EIA930_BALANCE_2020_Jul_Dec.csv OK
+data/EIA930_BALANCE_2021_Jan_Jun.csv OK
+data/EIA930_BALANCE_2021_Jul_Dec.csv OK
+data/EIA930_BALANCE_2022_Jan_Jun.csv OK
+data/EIA930_BALANCE_2022_Jul_Dec.csv OK
+data/EIA930_BALANCE_2023_Jan_Jun.csv OK
+data/EIA930_BALANCE_2023_Jul_Dec.csv OK
+data/EIA930_BALANCE_2024_Jan_Jun.csv OK
+data/EIA930_BALANCE_2024_Jul_Dec.csv OK
+data/EIA930_BALANCE_2025_Jan_Jun.csv OK
+data/EIA930_BALANCE_2025_Jul_Dec.csv OK
+data/EIA930_BALANCE_2026_Jan_Jun.csv OK
+files mismatched: 0
+{
+ "mode": "shuffle",
+ "amendment": 3,
+ "n_ba_D9": 44,
+ "n_ba": 46,
+ "dropped": [],
+ "first_stage_F_cluster_min": 131.15127934298647,
+ "primary": [
+  0.001902717116055004,
+  -0.0715924760293541,
+  0.0682957217063036,
+  0
+ ],
+ "checks": {
+  "D1_drop_top3_leverage": [
+   0.0014306085359248187,
+   -0.07505549175876747,
+   0.07353377859672185,
+   0
+  ],
+  "D2_drop_2020_2021": [
+   -0.034123207629149575,
+   -0.10125977134130582,
+   0.033350523469645614,
+   0
+  ],
+  "D3_weather_covariate": [
+   0.002121822308376769,
+   -0.06952286583385817,
+   0.06776835832243629,
+   0
+  ],
+  "D4_trough_mechanism": [
+   0.018862758165742836,
+   -0.07195377380345155,
+   0.10698013989141336,
+   0
+  ],
+  "D5_single_year_iv": [
+   0.02027025842627808,
+   -0.06544346327499524,
+   0.12416422466621835,
+   0
+  ],
+  "D6_drop_boundary_flagged": [
+   0.01784468597181501,
+   -0.040902792156660844,
+   0.08151866472921727,
+   0
+  ],
+  "D7a_iv_h2_by_h1": [
+   -0.005139573102138759,
+   -0.0929694645842392,
+   0.07166048903513732,
+   0
+  ],
+  "D7b_iv_h1_by_h2": [
+   0.008945007334248767,
+   -0.06431345513054065,
+   0.08128399513779244,
+   0
+  ],
+  "D8_lagged_exposure": [
+   -0.07850563543371741,
+   -0.16750175113278007,
+   0.0002683886889278421,
+   0
+  ],
+  "D9_crossfit_iv": [
+   0.015386805283900296,
+   -0.04357054277415159,
+   0.078771910163802,
+   0
+  ]
+ },
+ "call": "PIVOT",
+ "reasons": [
+  "KILL downgraded",
+  "D8_lagged_exposure:ci_lo<=-0.125"
+ ],
+ "shuffle_call": null,
+ "final_call": "PIVOT",
+ "wording": "Neither GO nor KILL region (or a decisive check downgraded the call); no mechanism claim.",
+ "skipped_draws": {
+  "primary": 0,
+  "D1_drop_top3_leverage": 0,
+  "D2_drop_2020_2021": 0,
+  "D3_weather_covariate": 0,
+  "D4_trough_mechanism": 0,
+  "D5_single_year_iv": 0,
+  "D6_drop_boundary_flagged": 0,
+  "D7a_iv_h2_by_h1": 0,
+  "D7b_iv_h1_by_h2": 0,
+  "D8_lagged_exposure": 0,
+  "D9_crossfit_iv": 0
+ },
+ "D8_ci": [
+  -0.07850563543371741,
+  -0.16750175113278007,
+  0.0002683886889278421
+ ],
+ "descriptive": {
+  "ols_single_year_full_p10 (v0 primary)": [
+   0.015576160908161862,
+   -0.03665486624509729,
+   0.06417060730024593,
+   0
+  ],
+  "ols_roll2_avg_halves": [
+   0.0016149355438436043,
+   -0.06140566232750849,
+   0.056844153410902105,
+   0
+  ],
+  "ols_single_year_with_2026H1": [
+   0.010757182508911023,
+   -0.046628168449607,
+   0.06306227121986535,
+   0
+  ],
+  "n_2026H1": 45
+ },
+ "year_fe_vs_betaXbar": {
+  "years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "tau_rel_2020": [
+   0.0,
+   -0.9769820229180042,
+   -1.0928253767886695,
+   -1.1974423155398166,
+   -1.4811342480145022,
+   -1.328479957750445
+  ],
+  "beta_iv_x_mean_rel_2020": [
+   0.0,
+   0.003401199822415599,
+   0.006595905380059126,
+   0.0025286649645004044,
+   0.0019743173210568,
+   0.004010248189785435
+  ]
+ },
+ "cpu_s": 13.099189272,
+ "wall_s": 13.108169078826904
+}
+TIMING cpu_s 13.386939 wall_s 14.476482152938843 maxrss_MB 465.3671875

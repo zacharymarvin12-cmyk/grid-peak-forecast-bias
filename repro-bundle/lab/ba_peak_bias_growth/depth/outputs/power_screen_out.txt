@@ -1,0 +1,234 @@
+=== POWER SCREEN: a0 beta_corr (60d-corrected published fcst) main ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0508
+MDE (2.8×SE) = 0.1422
+CI half-width (1.96×SE) = 0.09957
+checks:
+  [FAIL] threshold -0.125: stat=0.1422 vs line=0.125  factor=1.14
+  [PASS] threshold -0.25: stat=0.1422 vs line=0.25  factor=0.57
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=-0.125)=0.994  P(GO|true=-0.125)=0.006
+  P(GO|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.513
+suggested re-scope: line_for_mde=0.15
+VERDICT: RESCOPE
+reason: MDE or half-width exceeds a line (factor 1.14 ≤ 2.00); a modest widening could make the rule testable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a0 beta_corr cons ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0605
+MDE (2.8×SE) = 0.1694
+CI half-width (1.96×SE) = 0.1186
+checks:
+  [FAIL] threshold -0.125: stat=0.1694 vs line=0.125  factor=1.36
+  [PASS] threshold -0.25: stat=0.1694 vs line=0.25  factor=0.68
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=-0.125)=0.981  P(GO|true=-0.125)=0.019
+  P(GO|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.513
+suggested re-scope: line_for_mde=0.2
+VERDICT: RESCOPE
+reason: MDE or half-width exceeds a line (factor 1.36 ≤ 2.00); a modest widening could make the rule testable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a0 delta_beta corr-op main ===
+source: given   scale: additive   seed: 20261116
+SE = 0.1198
+MDE (2.8×SE) = 0.3354
+CI half-width (1.96×SE) = 0.2348
+checks:
+  [FAIL] threshold 0.15: stat=0.3354 vs line=0.15  factor=2.24
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.977  P(GO|true=0.0)=0.023
+  P(PIVOT|true=0.15)=0.751  P(GO|true=0.15)=0.249
+suggested re-scope: line_for_mde=0.4
+VERDICT: KILL-UNDERPOWERED
+reason: MDE or required size exceeds every line by a factor 2.24 > 2.00; a re-scope would break the claim or is not obtainable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a0 delta_beta corr-op cons ===
+source: given   scale: additive   seed: 20261116
+SE = 0.1355
+MDE (2.8×SE) = 0.3794
+CI half-width (1.96×SE) = 0.2656
+checks:
+  [FAIL] threshold 0.15: stat=0.3794 vs line=0.15  factor=2.53
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.977  P(GO|true=0.0)=0.023
+  P(PIVOT|true=0.15)=0.795  P(GO|true=0.15)=0.205
+suggested re-scope: line_for_mde=0.4
+VERDICT: KILL-UNDERPOWERED
+reason: MDE or required size exceeds every line by a factor 2.53 > 2.00; a re-scope would break the claim or is not obtainable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: b 2026 holdout split-half IV main ===
+source: given   scale: additive   seed: 20261116
+SE = 0.739
+MDE (2.8×SE) = 2.069
+CI half-width (1.96×SE) = 1.448
+checks:
+  [FAIL] threshold -0.125: stat=2.069 vs line=0.125  factor=16.55
+  [FAIL] threshold -0.25: stat=2.069 vs line=0.25  factor=8.28
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.975  P(GO|true=0.0)=0.025
+  P(PIVOT|true=-0.125)=0.964  P(GO|true=-0.125)=0.036
+suggested re-scope: line_for_mde=2.5
+VERDICT: KILL-UNDERPOWERED
+reason: MDE or required size exceeds every line by a factor 16.55 > 2.00; a re-scope would break the claim or is not obtainable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: b 2026 holdout cons ===
+source: given   scale: additive   seed: 20261116
+SE = 0.865
+MDE (2.8×SE) = 2.422
+CI half-width (1.96×SE) = 1.695
+checks:
+  [FAIL] threshold -0.125: stat=2.422 vs line=0.125  factor=19.38
+  [FAIL] threshold -0.25: stat=2.422 vs line=0.25  factor=9.69
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.975  P(GO|true=0.0)=0.025
+  P(PIVOT|true=-0.125)=0.965  P(GO|true=-0.125)=0.035
+suggested re-scope: line_for_mde=2.5
+VERDICT: KILL-UNDERPOWERED
+reason: MDE or required size exceeds every line by a factor 19.38 > 2.00; a re-scope would break the claim or is not obtainable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: c lag-sum L1..6 main ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0333
+MDE (2.8×SE) = 0.09324
+CI half-width (1.96×SE) = 0.06527
+checks:
+  [FAIL] threshold -0.05: stat=0.09324 vs line=0.05  factor=1.86
+  [PASS] threshold -0.1: stat=0.09324 vs line=0.1  factor=0.93
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.999  P(GO|true=0.0)=0.001
+  P(PIVOT|true=-0.05)=0.934  P(GO|true=-0.05)=0.066
+  P(GO|true=-0.1)=0.487  P(PIVOT|true=-0.1)=0.513
+suggested re-scope: line_for_mde=0.1
+VERDICT: RESCOPE
+reason: MDE or half-width exceeds a line (factor 1.86 ≤ 2.00); a modest widening could make the rule testable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: c lag-sum cons ===
+source: given   scale: additive   seed: 20261116
+SE = 0.034
+MDE (2.8×SE) = 0.0952
+CI half-width (1.96×SE) = 0.06664
+checks:
+  [FAIL] threshold -0.05: stat=0.0952 vs line=0.05  factor=1.90
+  [PASS] threshold -0.1: stat=0.0952 vs line=0.1  factor=0.95
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.998  P(GO|true=0.0)=0.002
+  P(PIVOT|true=-0.05)=0.931  P(GO|true=-0.05)=0.069
+suggested re-scope: line_for_mde=0.1
+VERDICT: RESCOPE
+reason: MDE or half-width exceeds a line (factor 1.90 ≤ 2.00); a modest widening could make the rule testable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: c beta0 contemporaneous main ===
+source: given   scale: additive   seed: 20261116
+SE = 0.017
+MDE (2.8×SE) = 0.0476
+CI half-width (1.96×SE) = 0.03332
+checks:
+  [PASS] threshold -0.05: stat=0.0476 vs line=0.05  factor=0.95
+  [PASS] threshold -0.1: stat=0.0476 vs line=0.1  factor=0.48
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=-0.05)=0.998  P(GO|true=-0.05)=0.002
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a1 rel peak-MAE gain % (ASSUMED SD 3pp) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.44
+MDE (2.8×SE) = 1.232
+CI half-width (1.96×SE) = 0.8624
+checks:
+  [FAIL] threshold 1.0: stat=1.232 vs line=1  factor=1.23
+  [PASS] threshold 2.0: stat=1.232 vs line=2  factor=0.62
+operating characteristics (Wald simulation):
+  P(KILL|true=0.0)=0.991  P(PIVOT|true=0.0)=0.009
+  P(KILL|true=1.0)=0.487  P(PIVOT|true=1.0)=0.504  P(GO|true=1.0)=0.009
+suggested re-scope: line_for_mde=1.5
+VERDICT: RESCOPE
+reason: MDE or half-width exceeds a line (factor 1.23 ≤ 2.00); a modest widening could make the rule testable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a1 rel peak-MAE gain % (ASSUMED SD 5pp) ===
+source: given   scale: additive   seed: 20261116
+SE = 0.74
+MDE (2.8×SE) = 2.072
+CI half-width (1.96×SE) = 1.45
+checks:
+  [FAIL] threshold 1.0: stat=2.072 vs line=1  factor=2.07
+  [FAIL] threshold 2.0: stat=2.072 vs line=2  factor=1.04
+operating characteristics (Wald simulation):
+  P(KILL|true=0.0)=0.762  P(PIVOT|true=0.0)=0.237  P(GO|true=0.0)=0.000
+  P(PIVOT|true=1.0)=0.723  P(KILL|true=1.0)=0.254  P(GO|true=1.0)=0.023
+suggested re-scope: line_for_mde=2.5
+VERDICT: KILL-UNDERPOWERED
+reason: MDE or required size exceeds every line by a factor 2.07 > 2.00; a re-scope would break the claim or is not obtainable.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a0 beta_corr main, rescoped kill line -0.17 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0508
+MDE (2.8×SE) = 0.1422
+CI half-width (1.96×SE) = 0.09957
+checks:
+  [PASS] threshold -0.17: stat=0.1422 vs line=0.17  factor=0.84
+  [PASS] threshold -0.25: stat=0.1422 vs line=0.25  factor=0.57
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=-0.17)=0.944  P(GO|true=-0.17)=0.056
+  P(GO|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a0 beta_corr cons, rescoped kill line -0.17 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0605
+MDE (2.8×SE) = 0.1694
+CI half-width (1.96×SE) = 0.1186
+checks:
+  [PASS] threshold -0.17: stat=0.1694 vs line=0.17  factor=1.00
+  [PASS] threshold -0.25: stat=0.1694 vs line=0.25  factor=0.68
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=-0.17)=0.911  P(GO|true=-0.17)=0.089
+  P(GO|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: c lag-sum main, line -0.10 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0333
+MDE (2.8×SE) = 0.09324
+CI half-width (1.96×SE) = 0.06527
+checks:
+  [PASS] threshold -0.1: stat=0.09324 vs line=0.1  factor=0.93
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.999  P(GO|true=0.0)=0.001
+  P(GO|true=-0.1)=0.487  P(PIVOT|true=-0.1)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: c lag-sum cons, line -0.10 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.034
+MDE (2.8×SE) = 0.0952
+CI half-width (1.96×SE) = 0.06664
+checks:
+  [PASS] threshold -0.1: stat=0.0952 vs line=0.1  factor=0.95
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=0.998  P(GO|true=0.0)=0.002
+  P(GO|true=-0.1)=0.487  P(PIVOT|true=-0.1)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+=== POWER SCREEN: a1 rel peak-MAE gain %, ASSUMED SD 3pp, line 1.5 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.44
+MDE (2.8×SE) = 1.232
+CI half-width (1.96×SE) = 0.8624
+checks:
+  [PASS] threshold 1.5: stat=1.232 vs line=1.5  factor=0.82
+operating characteristics (Wald simulation):
+  P(PIVOT|true=0.0)=1.000
+  P(PIVOT|true=1.5)=0.487  P(GO|true=1.5)=0.513
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===

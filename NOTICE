@@ -1,0 +1,42 @@
+NOTICE — third-party data and attributions
+
+Package code is MIT and the paper text is CC BY 4.0, both
+Copyright © 2026 Zachary Marvin (see LICENSE and LICENSE-paper).
+Neither licence covers third-party material, which keeps its own terms.
+
+1. U.S. Energy Information Administration, Form EIA-930 BALANCE
+   six-month files, https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/
+   The analysis read 22 files (2016 H1 to 2026 H2). The 21 files up to
+   2026 H1 are not shipped; scripts/fetch_data.sh downloads them and checks
+   their sha256. The 2026 H2 file, since revised upstream, is shipped
+   unmodified but gzip-compressed
+   (repro-bundle/lab/ba_peak_bias_growth/depth/data/EIA930_BALANCE_2026_Jul_Dec.csv.gz).
+   The files were downloaded by the lab
+   in 2026 (the 2026 H2 file on 19 November 2026; exact dates for the others
+   were not recorded). Terms (https://www.eia.gov/about/copyrights_reuse.php, checked
+   24 November 2026): "U.S. government publications are in the public domain
+   and are not subject to copyright protection." EIA asks users to
+   acknowledge the source with the publication date.
+   Source: U.S. Energy Information Administration, Form EIA-930 Hourly
+   Electric Grid Monitor six-month BALANCE files (downloaded 2026).
+
+2. Cardinal Grid Notes 1 and 3 (cited prior art; not redistributed).
+   - Guerra Filho, R. W. C. (2026). Day-Ahead Load Forecast Accuracy of U.S.
+     Balancing Authorities, 2015–2026. Cardinal Grid Notes 1.
+     doi:10.5281/zenodo.22883589. CC BY 4.0.
+   - Cardinal Grid (2026). An Open Day-Ahead Load Forecaster on 43 U.S.
+     Balancing Authorities. Cardinal Grid Notes 3. doi:10.5281/zenodo.23327590.
+     CC BY 4.0. The note's 60-day correction formula for addendum E1 is
+     taken from this work.
+   The lab's saved copies of these and other prior-art documents are not
+   shipped; they are listed by sha256 in repro-bundle/NOT_SHIPPED.tsv.
+
+3. NOAA ISD-Lite sample (722590-03927-2025.gz): a download check only, read
+   by no analysis; not shipped (URL in repro-bundle/NOT_SHIPPED.tsv).
+
+4. Build tools. The PDF is built with tectonic. No tool, TeX support file,
+   Python wheel or font is shipped; each keeps its own licence.
+
+The files under repro-bundle/ are the frozen reviewed bundle. Any "internal
+only", "licence TBD" or "do not publish" wording inside them is historical
+and is superseded by LICENSE, LICENSE-paper and this NOTICE.

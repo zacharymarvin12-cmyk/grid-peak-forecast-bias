@@ -1,0 +1,9 @@
+--- frozen/run_all.sh
++++ repro-bundle/run_all.sh
+@@ -25,4 +25,4 @@
+ export BUNDLE_OUT="$OUT" BUNDLE_LAB_ROOT="$LAB" PYTHONPATH="$B/tools/pathshim${PYTHONPATH:+:$PYTHONPATH}" OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+-(cd "$B" && sha256sum --quiet -c MANIFEST.sha256) || { echo "!!! bundle MANIFEST.sha256 mismatch (shipped data/code changed). ABORTING." >&2; exit 2; }
+-echo "== bundle MANIFEST.sha256 OK (data, code, frozen outputs)"
++(cd "$B" && sha256sum --quiet -c MANIFEST.release.sha256) || { echo "!!! bundle MANIFEST.release.sha256 mismatch (shipped data/code changed). ABORTING." >&2; exit 2; }
++echo "== bundle MANIFEST.release.sha256 OK (data, code, frozen outputs)"
+ echo "== out-dir: $OUT"

@@ -1,0 +1,60 @@
+=== POWER SCREEN: panel-within-beta SE=0.016 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.016
+MDE (2.8×SE) = 0.0448
+CI half-width (1.96×SE) = 0.03136
+checks:
+  [PASS] threshold -0.25: stat=0.0448 vs line=0.25  factor=0.18
+  [PASS] margin 0.25 (MDE): stat=0.0448 vs line=0.25  factor=0.18
+  [PASS] margin 0.25 (INCONCLUSIVE half-width): stat=0.03136 vs line=0.25  factor=0.13
+concentration (n=46): top1=0.159  top5=0.462  top10=0.665  Kish n_eff=16.3
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(INCONCLUSIVE|true=0.0)=1.000
+  P(INCONCLUSIVE|true=-0.125)=1.000
+  P(CONFIRMED|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.490  P(INCONCLUSIVE|true=-0.25)=0.023
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+====
+=== POWER SCREEN: panel-within-beta SE=0.0259 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0259
+MDE (2.8×SE) = 0.07252
+CI half-width (1.96×SE) = 0.05076
+checks:
+  [PASS] threshold -0.25: stat=0.07252 vs line=0.25  factor=0.29
+  [PASS] margin 0.25 (MDE): stat=0.07252 vs line=0.25  factor=0.29
+  [PASS] margin 0.25 (INCONCLUSIVE half-width): stat=0.05076 vs line=0.25  factor=0.20
+concentration (n=46): top1=0.159  top5=0.462  top10=0.665  Kish n_eff=16.3
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(INCONCLUSIVE|true=0.0)=1.000
+  P(INCONCLUSIVE|true=-0.125)=0.997  P(PIVOT|true=-0.125)=0.003
+  P(CONFIRMED|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.490  P(INCONCLUSIVE|true=-0.25)=0.023
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+====
+=== POWER SCREEN: panel-within-beta SE=0.0518 ===
+source: given   scale: additive   seed: 20261116
+SE = 0.0518
+MDE (2.8×SE) = 0.145
+CI half-width (1.96×SE) = 0.1015
+checks:
+  [PASS] threshold -0.25: stat=0.145 vs line=0.25  factor=0.58
+  [PASS] margin 0.25 (MDE): stat=0.145 vs line=0.25  factor=0.58
+  [PASS] margin 0.25 (INCONCLUSIVE half-width): stat=0.1015 vs line=0.25  factor=0.41
+concentration (n=46): top1=0.159  top5=0.462  top10=0.665  Kish n_eff=16.3
+  leave-top-k (20% rule): k=0  dropped=[]
+  -> use an empirical or bootstrap SD, not a binomial/ICC formula
+operating characteristics (Wald simulation):
+  P(INCONCLUSIVE|true=0.0)=0.996  P(PIVOT|true=0.0)=0.004
+  P(PIVOT|true=-0.125)=0.302  P(INCONCLUSIVE|true=-0.125)=0.691  P(CONFIRMED|true=-0.125)=0.007
+  P(CONFIRMED|true=-0.25)=0.487  P(PIVOT|true=-0.25)=0.490  P(INCONCLUSIVE|true=-0.25)=0.023
+VERDICT: PASS
+reason: MDE meets every line and the CI half-width fits inside any margin.
+=== END POWER SCREEN ===
+====

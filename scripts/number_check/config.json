@@ -1,0 +1,144 @@
+{
+  "name": "ba_peak_bias_growth public note (paper/note.md, paper/note.tex)",
+  "root": "../..",
+  "papers": [
+    "paper/note.md",
+    "paper/note.tex"
+  ],
+  "results": {
+    "results": "repro-bundle/lab/ba_peak_bias_growth/outputs/results.json",
+    "shuffle": "repro-bundle/lab/ba_peak_bias_growth/outputs/results_shuffle.json",
+    "e1": "repro-bundle/lab/ba_peak_bias_growth/depth/outputs/e1_results.json",
+    "errata_E1": "errata/beta_published_ci.json",
+    "x_split_half": "repro-bundle/lab/ba_peak_bias_growth/outputs/x_split_half.json"
+  },
+  "exclude_keys": [
+    "cpu_s",
+    "wall_s",
+    "mem",
+    "mem_mb",
+    "maxrss",
+    "elapsed_s"
+  ],
+  "external_sections": "^(?:\\d+\\.\\s*)?(Introduction|References|Related work|Prior art)",
+  "derived": {
+    "beta_published_45": "J['e1']['primary'][0] - J['e1']['descriptive_delta_beta_corr_minus_op'][0]",
+    "ratio_ols_iv_single": "J['results']['descriptive']['ols_single_year_full_p10 (v0 primary)'][0] / J['results']['primary'][0]",
+    "ratio_ols_iv_roll2": "J['results']['descriptive']['ols_roll2_avg_halves'][0] / J['results']['primary'][0]",
+    "sb_reliability_roll2": "J['eiv_screen']['p10_roll2']['spearman_brown']"
+  },
+  "aux": {
+    "eiv_screen": "repro-bundle/lab/ba_peak_bias_growth/outputs/eiv_screen.json"
+  },
+  "text_sources": [
+    "repro-bundle/lab/ba_peak_bias_growth/README.md",
+    "repro-bundle/lab/ba_peak_bias_growth/AMENDMENTS.md",
+    "repro-bundle/lab/ba_peak_bias_growth/RESULTS.md",
+    "repro-bundle/lab/ba_peak_bias_growth/REVIEW_PLAN.md",
+    "repro-bundle/lab/ba_peak_bias_growth/REVIEW_RESULT.md",
+    "repro-bundle/lab/ba_peak_bias_growth/depth/E1_PREREG.md",
+    "repro-bundle/lab/ba_peak_bias_growth/depth/E1_RESULTS.md",
+    "repro-bundle/lab/ba_peak_bias_growth/depth/REVIEW_RESULT_E1.md",
+    "repro-bundle/CRITIC_BUNDLE_REVIEW.md"
+  ],
+  "scope": [
+    {
+      "section_re": "Addendum",
+      "labels": [
+        "e1",
+        "errata_E1"
+      ]
+    },
+    {
+      "section_re": "^Errata|^E-\\d",
+      "labels": [
+        "errata_E1",
+        "e1"
+      ]
+    },
+    {
+      "section_re": "Abstract|Reproducibility",
+      "labels": [
+        "results",
+        "shuffle",
+        "e1",
+        "errata_E1",
+        "x_split_half"
+      ]
+    },
+    {
+      "section_re": "Methods|Results|Limitations|Table",
+      "labels": [
+        "results",
+        "shuffle",
+        "x_split_half"
+      ]
+    }
+  ],
+  "declared_nonjson": [
+    {
+      "printed": [
+        "1.6",
+        "1.8",
+        "4.7",
+        "6.4"
+      ],
+      "context_re": "ERCO",
+      "why": "ERCO exposures: outputs/eiv_exposures.npz (not a JSON)"
+    },
+    {
+      "printed": [
+        "2.43",
+        "-0.76"
+      ],
+      "context_re": "within-BA standard deviation|within-BA SD",
+      "why": "within-BA SD from outputs/eiv_exposures.npz (not a JSON); -0.76 = primary x 2.43"
+    },
+    {
+      "printed": [
+        "0.25",
+        "-0.25"
+      ],
+      "context_re": "(?:at most|meeting a|\\|(?:\u03b2|\\\\beta)\\|\\s*(?:\u2265|\\\\ge)|smaller than)\\s*\\$?\\s*[\u2212-]?\\$?\\s*0\\.25",
+      "why": "pre-registered GO threshold (decide_v3), not a result"
+    }
+  ],
+  "pin_prefer": [
+    {
+      "section_re": "^Abstract",
+      "path_re": [
+        "^results\\.primary",
+        "^results\\.checks\\.D9_crossfit_iv",
+        "^e1\\.primary",
+        "^(results|e1)\\.n_ba$"
+      ]
+    },
+    {
+      "section_re": "Addendum|^E-\\d|Errata",
+      "path_re": [
+        "^e1\\.primary",
+        "^derived\\.",
+        "^e1\\.descriptive",
+        "^errata_E1\\.",
+        "^e1\\."
+      ]
+    },
+    {
+      "section_re": ".",
+      "path_re": [
+        "^results\\.primary",
+        "^results\\.checks\\.D9_crossfit_iv",
+        "^results\\.checks\\.",
+        "^results\\.",
+        "^derived\\.",
+        "^shuffle\\.checks\\.",
+        "^shuffle\\.",
+        "^x_split_half\\."
+      ]
+    }
+  ],
+  "audit_key_sections": "Abstract|Results|Table",
+  "primary_re": "^(results|e1)\\.primary",
+  "control_d_sections": "Abstract",
+  "lock_prefix": "LOCK_none_discover_mode"
+}

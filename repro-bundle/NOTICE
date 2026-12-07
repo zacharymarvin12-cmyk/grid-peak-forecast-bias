@@ -1,0 +1,25 @@
+NOTICE — third-party data in the ba_peak_bias_growth paper bundle
+
+Internal only. Credit or terms are recorded only as they already appear in project source files (the project README, the note, REFERENCES_CHECK.md, and this bundle’s README). No DATA_LICENSES* or DATA_HASHES.tsv file was found in the project root. Our own code licence is TBD (pending user approval). This file does not choose or apply a release licence for our code.
+
+Written 23 November 2026, 2:07 PM ET (America/New_York).
+Updated 24 November 2026 (EIA-930 terms from eia_copyright.raw). Round-2 update 24 November 2026, 11:11 AM ET: Cardinal Grid Note 1 CC BY 4.0 applied from r2/cg1_api_ua.raw and r2/cg1_oai.raw.
+
+1. EIA-930 BALANCE six-month files (analysis input)
+   Files: lab/ba_peak_bias_growth/data/ (2016 H1 – 2026 H1) and, for E1, depth/data/EIA930_BALANCE_2026_Jul_Dec.csv.
+   Upstream as stated in the project README and the note:
+     https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/
+   Terms as stated: “public EIA-930 BALANCE six-month files” / “public EIA downloads”.
+   Terms (https://www.eia.gov/about/copyrights_reuse.php, opened 24 Nov 2026): "U.S. government publications are in the public domain and are not subject to copyright protection." EIA asks for an acknowledgment with the publication date, e.g. "Source: U.S. Energy Information Administration (<date>)."
+   Flag: the note's data statement names "the public EIA-930 BALANCE six-month files" but does not use that acknowledgment wording with a publication date. The frozen note was not edited in this pass.
+
+2. Cardinal Grid Note 3 PDF (cited prior art, stored in sources/)
+   File: sources/cardinal-grid-note-03-open-forecaster-43-bas.pdf
+   Upstream as stated in the note and REFERENCES_CHECK.md: DOI 10.5281/zenodo.23327590; Zenodo record API listed the file as access_right open, licence CC BY 4.0.
+   Credit / terms as stated: CC BY 4.0.
+
+3. Cardinal Grid Note 1 (cited prior art)
+   DOI 10.5281/zenodo.22883589, as stated in the note and the project README.
+   Licence: CC BY 4.0 (Zenodo record 22883589, v1.3, published 21 Sep 2026). Readable snapshots `terms_check_raw/r2/cg1_api_ua.raw` and `r2/cg1_oai.raw` (both HTTP 200, 24 Nov 2026): API `"license": {"id": "cc-by-4.0"}`; OAI-DataCite `<rights … rightsIdentifier="cc-by-4.0">Creative Commons Attribution 4.0 International</rights>`. Cited as prior art only, not redistributed.
+
+Code in this bundle: licence TBD (pending user approval). The note body itself has no code-licence line; none is added here.
