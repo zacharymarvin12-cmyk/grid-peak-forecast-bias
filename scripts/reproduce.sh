@@ -32,6 +32,7 @@ if [ ! -x "$ROOT/.venv/bin/python" ]; then
   else "$ROOT/.venv/bin/pip" install --quiet --require-hashes -r "$B/requirements.lock"; fi
 fi
 echo "== 5. repro-bundle/run_all.sh"
+mkdir -p "$(dirname "$OUT")"   # tee below opens "$OUT.run_all.log" before run_all.sh creates the directory
 nice -n 19 "$B/run_all.sh" --python "$ROOT/.venv/bin/python" --out-dir "$OUT" | tee "$OUT.run_all.log"
 grep -q "^SUMMARY: 2/2" "$OUT/COMPARE.txt" && grep -q "^SUMMARY: 1/1" "$OUT/COMPARE.txt" || { echo "   COMPARE did not report 2/2 and 1/1 identical"; exit 1; }
 echo "== 6. number check of the public paper"

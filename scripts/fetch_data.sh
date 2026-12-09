@@ -21,7 +21,8 @@ while IFS=$'\t' read -r h n p url how; do
     [ -n "$s" ] || { echo "   MISSING in $FROM: $b"; bad=$((bad+1)); continue; }
     case "$s" in *.gz) gzip -dc "$s" > "$f.part";; *) cp "$s" "$f.part";; esac
   else
-    curl -fsSL --retry 3 -o "$f.part" "$url"
+    curl -fsSL --retry 3 --retry-all-errors --connect-timeout 30 --max-time 1800 --speed-limit 10000 --speed-time 120 -o "$f.part" "$url" \
+      || { echo "   DOWNLOAD FAILED (curl rc=$?) $p"; rm -f "$f.part"; bad=$((bad+1)); continue; }
   fi
   if [ "$(sha256sum "$f.part" | cut -d' ' -f1)" = "$h" ]; then mv "$f.part" "$f"; ok=$((ok+1))
   else echo "   SHA256 DIFFERS (upstream changed?) $p"; rm -f "$f.part"; bad=$((bad+1)); fi
